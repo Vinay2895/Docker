@@ -9,12 +9,12 @@
         name: git
         state: present
 
-    - name: install httpd
+    - name: install httpd # install httpd
       yum:
         name: httpd
         state: present
 
-    - name: httpd service start
+    - name: httpd service start # start httpd as a service
       service:
         name: httpd
         state: started
