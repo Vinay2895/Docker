@@ -5,4 +5,4 @@ RUN dnf install -y httpd
 # port is exposed to 80
 EXPOSE 80
 
-CMD ["/usr/sbin/httpd", "-D", "FOREGROUND"]
+CMD ["/usr/sbin/httpd", "-D", "FOREGROUND"] # blocking you from typing new commands until it finishes or is stopped
