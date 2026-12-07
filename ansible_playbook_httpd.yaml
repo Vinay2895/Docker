@@ -25,13 +25,13 @@
       register: output_status
       tags: service_httpd
 
-    - name: Display httpd service start
+    - name: Display httpd service start #display httpd service status
       debug:
         var: output_status.stdout
       tags: service_httpd
 
 
-    - name: deploying index.html code
+    - name: deploying index.html code # copy index.html from local to target host
       copy:
         src: /opt/index.html
         dest: /var/www/html/index.html
